@@ -1,0 +1,6 @@
+employee_id,First_name,last_name,start_date,end_date
+1,Departed,Case,01/01/2025,01/01/2026
+2,Current,Case,01/01/2024,
+3,Future,Departed,05/23/2026,12/31/2026
+4,Final,Day,03/12/2005,12/11/2026
+5,Departed,Valid,08/10/2026,10/31/2026

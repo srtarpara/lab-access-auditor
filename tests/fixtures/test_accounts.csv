@@ -1,0 +1,8 @@
+employee_id,user_name,active
+1,jdoe,Y
+1,jdoe_secondary,Y
+1,jdoe_old,N
+2,mann,Y
+3,asmith,Y
+4,bwilson,Y
+5,kpatel,N
